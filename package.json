@@ -1,0 +1,40 @@
+{
+  "name": "react-grid-virtualized",
+  "version": "1.0.0",
+  "description": "Grid virtualizada com react-virtualized, ordenação, busca, paginação e tipos de coluna customizáveis",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0",
+    "react-virtualized": ">=9.0.0"
+  },
+  "dependencies": {
+    "clsx": "^2.0.0",
+    "lucide-react": "^0.575.0",
+    "tailwind-merge": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@types/react-virtualized": "^9.22.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "react",
+    "grid",
+    "virtualized",
+    "table",
+    "react-virtualized"
+  ],
+  "author": "João Petrovich",
+  "license": "MIT"
+}
